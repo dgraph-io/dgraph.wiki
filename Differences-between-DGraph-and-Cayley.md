@@ -1,4 +1,4 @@
-Because of similarities between the two projects, I get asked this question a lot. So, I decided to make this a wiki page, for easy references.
+Because of similarities between the two projects, I get asked this question a lot. So, I decided to make this a wiki page, for easy references and to allow multiple view points.
 
 This article is based on [my response on Reddit](https://www.reddit.com/r/golang/comments/3uyj8m/announcing_alpha_release_of_open_source/cxjie55) to a similar question.
 
