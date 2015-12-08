@@ -1,4 +1,4 @@
-Based on [my response on Reddit](https://www.reddit.com/r/golang/comments/3uyj8m/announcing_alpha_release_of_open_source/cxjie55) to a similar question:
+Based on [my response on Reddit](https://www.reddit.com/r/golang/comments/3uyj8m/announcing_alpha_release_of_open_source/cxjie55) to a similar question.
 
 I haven’t looked too deep into [Cayley](https://github.com/google/cayley), but based on my understanding, it’s sort of like a graph layer on top of an existing database. It supports multiple of them. You can use a distributed database below it, for Cayley to support distribution. This means Cayley itself doesn’t need to tackle data distribution, snapshots, machine failures etc., and can rely on the database for these features. But also means, Cayley query performance would be bound by how data gets divided by underlying database, and affected by the number of intermediate/final results.
 
@@ -8,3 +8,5 @@ DGraph tackles this problem by dividing up the triple data `(subject S, predicat
 This allows keeping the total number of network calls required to process a query, linear to the complexity of the query, not the number of results. In addition, all the entities (S, O) are converted to `uint64` numbers because they are a lot more efficient to work on (CPU wise) and pass around (network wise).
 DGraph is aimed at squeezing great performance, so one could use this system in production, directly for user facing queries. It’s built with a very different design and ideology than Cayley.
 Btw, do have a look at the product roadmap to get a better understanding of where DGraph is headed: https://github.com/dgraph-io/dgraph/issues/1
+
+Update: Note that a fair comparison won't be possible without deeply understanding the internal workings of Cayley, and I have a lot of respect for Barak, it's prime author and my colleague at Google. So, take the above differences with a grain of salt. In fact, I'm really happy that there're are multiple open source Graph database projects to solve the Graph serving problem.
