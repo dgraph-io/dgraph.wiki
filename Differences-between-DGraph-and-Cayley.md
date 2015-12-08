@@ -1,6 +1,6 @@
 Because of similarities between the two projects, I get asked this question a lot. So, I decided to make this a wiki page, for easy references and to allow multiple view points.
 
-This article is based on [my response on Reddit](https://www.reddit.com/r/golang/comments/3uyj8m/announcing_alpha_release_of_open_source/cxjie55) to a similar question.
+> Note: _This article is based on [my response on Reddit](https://www.reddit.com/r/golang/comments/3uyj8m/announcing_alpha_release_of_open_source/cxjie55) to a similar question._
 
 I haven’t looked too deep into [Cayley](https://github.com/google/cayley), but based on my understanding, it’s sort of like a graph layer on top of an existing database. It supports multiple of them. You can use a distributed database below it, for Cayley to support distribution. This means Cayley itself doesn’t need to tackle data distribution, snapshots, machine failures etc., and can rely on the database for these features. But also means, Cayley query performance would be bound by how data gets divided by underlying database, and affected by the number of intermediate/final results.
 
