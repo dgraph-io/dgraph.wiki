@@ -1,12 +1,15 @@
-Over years of writing big scalable systems, I'm convinced that striving for simplicity wherever possible is the only way to build robust systems. This simplicity could be in design, or could be in coding, or could be achieved by rewriting the whole module, you just painfully wrote yesterday.
-
 **Pull requests are welcome**, as long as you're willing to put in the effort to meet the guidelines.
+
+> Over years of writing big scalable systems, I'm convinced that striving for simplicity wherever possible is the only way to build robust systems. This simplicity could be in design, or could be in coding, or could be achieved by rewriting the whole module, you just painfully wrote yesterday.
+
+> While putting all these guidelines in place, I'm aware that under certain circumstances some regression from the guidelines is inevitable. But, I hope that such a trade-off is clear and only applicable in rare conditions, with the knowledge that effort should be made as soon as possible to bring the project back within the guidelines.
 
 ## General Guidelines
 - DGraph aims for clear, well written, maintainable code.
 - Refactoring existing code now for better performance, better readability, or better testability wins over adding a new feature.
 - Don't add a function to a module that you don't use right now, or doesn't clearly enable a planned functionality.
 - Don't ship a half done feature, which would need to be significantly altered to fully work.
+- Avoid [technical debt](https://en.wikipedia.org/wiki/Technical_debt), like a cancer.
 
 ## Style Guide
 - If you see *any code* which clearly violates the style guide, please fix it and send a pull request. No need to ask for a permission.
