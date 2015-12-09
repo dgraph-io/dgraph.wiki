@@ -1,4 +1,12 @@
-**Pull requests are welcome.**
+Over years of writing big scalable systems, I'm convinced that striving for simplicity wherever possible is the only way to build robust systems. This simplicity could be in design, or could be in coding, or could be achieved by rewriting the whole module, you just painfully wrote yesterday.
+
+**Pull requests are welcome, as long as you're willing to respect the guidelines.**
+
+## General Guidelines
+- DGraph aims for clear, well written, maintainable code.
+- Refactoring existing code now for better performance, better readability, or better testability wins over adding a new feature.
+- Don't add a function to a module that you don't use right now, or doesn't clearly enable a planned functionality.
+- Don't ship a half done feature, which would need to be significantly altered to fully work.
 
 ## Style Guide
 We're following [Go Code Review](https://github.com/golang/go/wiki/CodeReviewComments).
