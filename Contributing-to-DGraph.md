@@ -9,7 +9,7 @@
 - Refactoring existing code now for better performance, better readability, or better testability wins over adding a new feature.
 - Don't add a function to a module that you don't use right now, or doesn't clearly enable a planned functionality.
 - Don't ship a half done feature, which would need to be significantly altered to fully work.
-- Avoid [technical debt](https://en.wikipedia.org/wiki/Technical_debt), like a cancer.
+- Avoid [technical debt](https://en.wikipedia.org/wiki/Technical_debt) like cancer.
 
 ## Style Guide
 - If you see *any code* which clearly violates the style guide, please fix it and send a pull request. No need to ask for a permission.
