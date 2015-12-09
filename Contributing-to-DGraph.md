@@ -1,6 +1,6 @@
 Over years of writing big scalable systems, I'm convinced that striving for simplicity wherever possible is the only way to build robust systems. This simplicity could be in design, or could be in coding, or could be achieved by rewriting the whole module, you just painfully wrote yesterday.
 
-**Pull requests are welcome, as long as you're willing to respect the guidelines.**
+**Pull requests are welcome, as long as you're willing to put in the effort to meet the guidelines.**
 
 ## General Guidelines
 - DGraph aims for clear, well written, maintainable code.
