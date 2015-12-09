@@ -6,6 +6,7 @@
 
 ## General Guidelines
 - DGraph aims for clear, well written, maintainable code.
+- Simple and minimal approach to features, like Go.
 - Refactoring existing code now for better performance, better readability, or better testability wins over adding a new feature.
 - Don't add a function to a module that you don't use right now, or doesn't clearly enable a planned functionality.
 - Don't ship a half done feature, which would need to be significantly altered to fully work.
