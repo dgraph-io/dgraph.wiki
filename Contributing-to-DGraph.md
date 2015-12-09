@@ -22,9 +22,8 @@
 ## Code Review Workflow
 - All contributors need to sign the [Contributor License Agreement](https://cla-assistant.io/dgraph-io/dgraph).
 - Pick an issue from [pending issues](https://github.com/dgraph-io/dgraph/issues).
-- If the issue isn't currently present in the list, file a new issue,
-or bring it up on [Google Group](https://groups.google.com/forum/#!forum/dgraph) or [Gitter Chat](https://gitter.im/dgraph-io/dgraph),
-so someone can file an issue on your behalf.
+- If the issue isn't currently present in the list, file a new issue.
+- If you file a new issue, do bring it up on [Google Group](https://groups.google.com/forum/#!forum/dgraph) or [Gitter Chat](https://gitter.im/dgraph-io/dgraph), and get someone with push access to think through the issue and acknowledge it.
 - Indicate that you're working on the issue by assigning the issue to yourself.
 - Create a new branch, write your code, and commit your changes locally.
 - Make sure you run `go test ./...` from the root.
