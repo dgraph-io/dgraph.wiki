@@ -9,6 +9,7 @@ Over years of writing big scalable systems, I'm convinced that striving for simp
 - Don't ship a half done feature, which would need to be significantly altered to fully work.
 
 ## Style Guide
+- If you see *any code* which clearly violates the style guide, please fix it and send a pull request. No need to ask for a permission.
 - We're following [Go Code Review](https://github.com/golang/go/wiki/CodeReviewComments).
 - Use `gofmt` for formatting your code.
 - Avoid unnecessary vertical spaces. Use your judgement, or follow the code review comments.
