@@ -16,6 +16,8 @@
 - If you see *any code* which clearly violates the style guide, please fix it and send a pull request. No need to ask for a permission.
 - We're following [Go Code Review](https://github.com/golang/go/wiki/CodeReviewComments).
 - Use `gofmt` for formatting your code.
+- Use `go vet` for checking your code.
+- Use `golint` as well. #5
 - Avoid unnecessary vertical spaces. Use your judgement, or follow the code review comments.
 - Wrap your code and comments to 100 characters, unless doing so makes the code less legible.
 
