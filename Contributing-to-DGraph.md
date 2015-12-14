@@ -17,7 +17,7 @@
 - We're following [Go Code Review](https://github.com/golang/go/wiki/CodeReviewComments).
 - Use `gofmt` for formatting your code.
 - Use `go vet` for checking your code.
-- Use `golint` as well. #5
+- Use `golint` as well.
 - Avoid unnecessary vertical spaces. Use your judgement, or follow the code review comments.
 - Wrap your code and comments to 100 characters, unless doing so makes the code less legible.
 
