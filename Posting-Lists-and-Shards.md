@@ -17,11 +17,13 @@ When an `Attribute` is divided among multiple shards, the keys would still be le
 Posting List concept sits at the core of DGraph. It's designed keeping performance and concurrency in mind.
 
 ## Mutations
-In addition to being written to a Commit Log, Mutations to posting lists get stored in 2 mutation layers in-memory.
+In addition to being written to a Commit Log, Mutations to posting lists get stored in 3 layers in-memory.
 
-L0: Immutable sorted list of Entity ids / Value
-L1: Map of index -> Value, used for Replace
-L2: Overlay of Add / Delete based off indices corresponding to L0
+```
+L0: Immutable sorted list of Entity ids / Value, stored persistently in RocksDB
+L1: Map of index -> Value, used for Replace instructions
+L2: Overlay of Add / Delete instructions based off indices corresponding to L0
+```
 
 These 3 layers together provide a way to do random accesses to any index, over a **sorted-looking** list. The cost of adding a mutation is `O(log N + log M), where N = number of elements in L0, and M = number of elements in L2`.
 
