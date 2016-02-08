@@ -20,6 +20,7 @@
 - Use `golint` as well.
 - Avoid unnecessary vertical spaces. Use your judgement, or follow the code review comments.
 - Wrap your code and comments to 100 characters, unless doing so makes the code less legible.
+- Follow the [C++ style guide](https://google.github.io/styleguide/cppguide.html) for any C/C++ code submissions.
 
 ## Code Review Workflow
 - All contributors need to sign the [Contributor License Agreement](https://cla-assistant.io/dgraph-io/dgraph).
