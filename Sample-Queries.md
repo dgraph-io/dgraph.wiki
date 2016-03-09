@@ -13,7 +13,7 @@
 }
 ``` 
 
-* Kevin bacon query  
+* All the actors (filmwise) who acted in movies in which Kevin bacon was a part 
 ```
 {
   me(_xid_: m.04954) {
@@ -41,7 +41,7 @@
 }
 ```
 
-* Steven Spielberg query 
+* Details of all the movies directed by Steven speilberg like release date, actors, genre etc.
 
 ```
 {
