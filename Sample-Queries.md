@@ -13,7 +13,7 @@
 }
 ``` 
 
-* All the actors (filmwise) who acted in movies in which Kevin bacon was a part 
+* All the actors (filmwise) who acted in movies in which Kevin Bacon was a part 
 ```
 {
   me(_xid_: m.04954) {
@@ -41,7 +41,7 @@
 }
 ```
 
-* Details of all the movies directed by Steven speilberg like release date, actors, genre etc.
+* Details of all the movies directed by Steven Speilberg like release date, actors, genre etc.
 
 ```
 {
@@ -69,7 +69,7 @@
   }
 }
 ```
-* A large query : All the actors who ever acted with actors who acted with Kevin bacon
+* A large query : All the actors who ever acted with actors who acted with Kevin Bacon
 ```
 {
   me(_xid_: m.04954) {
@@ -96,7 +96,7 @@
   }
 }
 ```
-* Genre of all the movies directed by Steven spielberg
+* Genre of all the movies directed by Steven Spielberg
 ```
 {
   me(_xid_: m.06pj8) {
