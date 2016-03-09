@@ -1,4 +1,4 @@
-* Find all movies in which Angelina joulie has acted :  
+* Find all movies in which Angelina Jolie has acted :  
 
 ```
 {
