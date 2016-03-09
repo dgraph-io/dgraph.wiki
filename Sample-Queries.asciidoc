@@ -1,4 +1,4 @@
-1. Find all movies in which Angelina joulie has acted :
+1. Find all movies in which Angelina joulie has acted : 
 {
   me(_xid_: m.0f4vbz) {
     type.object.name.en
