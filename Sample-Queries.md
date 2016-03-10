@@ -32,11 +32,12 @@
 }
 ```
 
-* Name of the given UID
+* Name of the given UID, and it's external ID
 ```
 {
   me(_uid_: 0x223c69ea256f0eb2) {
-    type.object.name.en 
+    type.object.name.en
+    _xid_
   }
 }
 ```
