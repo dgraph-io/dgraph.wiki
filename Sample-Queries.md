@@ -62,10 +62,10 @@
   }
 }
 ```
-* Countries Brad Pitt has acted in
+* Countries Courteney Cox has acted in
 ```
 {
-  me(_xid_: m.0c6qh) {
+  me(_xid_: m.01rr9f) {
     type.object.name.en
     film.actor.film {
         film.performance.film {
