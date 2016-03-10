@@ -109,6 +109,7 @@
   }
 }
 ```
+* Genre of all the movies acted by actor X
 * All the movies acted by Brad Pitt
 ```
 {
