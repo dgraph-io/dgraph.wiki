@@ -161,7 +161,8 @@
   }
 }
 ```
-* A large query : All the actors who ever acted with actors who acted with Kevin Bacon
+* A large query : All the actors who ever acted with actors who acted with Kevin Bacon.
+This query returns 146MB worth of data. So, please run it carefully.
 ```
 {
   me(_xid_: m.04954) {
