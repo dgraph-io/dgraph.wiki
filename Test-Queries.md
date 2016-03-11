@@ -162,7 +162,7 @@
 }
 ```
 * A large query : All the actors who ever acted with actors who acted with Kevin Bacon.
-This query returns 146MB worth of data. So, please run it carefully.
+This query returns 146MB worth of data, with 2.4M entities. It takes 30s to run it on the server. So, please run it carefully.
 ```
 {
   me(_xid_: m.04954) {
