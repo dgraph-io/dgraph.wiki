@@ -8,7 +8,7 @@ With this release, DGraph becomes one of the rare distributed native graph datab
 ## Changes
 There're a few changes in how v0.2 runs. We have isolated UID (Internal Unique IDs) and XID (External IDs) posting lists in their own RocksDB directory.
 
-The loader is now run in 2 passes. 1st pass assigns UIDs. And second pass, loads the data. This avoid doing any synchronization between instances; so the loading process can be run concurrently on multiple machines, and execute really fast, making zero network calls.
+The loader is now run in 2 passes. 1st pass assigns UIDs. And second pass loads the data. This avoids the need of synchronization between instances; so the loading process can be run concurrently on multiple machines, and can execute really fast, making zero network calls.
 
 Server at instance 0 handles the UID assignment. UID assignment requires modifying multiple posting lists transactionally. These posting lists could lie on different servers, and we don't currently support distributed transactions. So, all the UID retrieval and assignment is handled by one server (instanceIdx=0).
 
