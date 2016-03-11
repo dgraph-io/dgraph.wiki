@@ -148,9 +148,6 @@
       film.film.country
       film.film.starring {
         film.performance.actor {
-          film.director.film {
-            type.object.name.en
-          }
           type.object.name.en
         }
         film.performance.character {
