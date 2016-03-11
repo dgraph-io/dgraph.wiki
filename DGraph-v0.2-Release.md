@@ -19,4 +19,4 @@ Mutations are by nature distributed in this version. They'll first retrieve (or 
 Right now, there's no data replication, or shard movement. Those features will be handled in later versions. You must specify the IP address of every worker up front, and let them connect to each other before executing queries.
 
 ## Performance
-Both the loader performance and query performance has improved compared to v0.1. Loader performance has improved several factors, largely due to optimizations in how we write to RocksDB (asynchronously, rather than synchronously). The memory usage growth while loading is also lot more controlled than v0.1, because we're continuously merging dirty posting lists and evicting them from memory.
+Both the loader performance and query performance has improved compared to v0.1. Loader performance has improved several factors (10x), largely due to optimizations in how we write to RocksDB (asynchronously, rather than synchronously). The memory usage growth while loading is also lot more controlled than v0.1, because we're continuously merging dirty posting lists and evicting them from memory.
