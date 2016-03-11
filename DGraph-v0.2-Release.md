@@ -8,7 +8,7 @@ The loader is now run in 2 passes. 1st pass assigns UIDs. And second pass, loads
 
 Server at instance 0 handles the UID assignment. UID assignment requires modifying multiple posting lists transactionally. These posting lists could lie on different servers, and we don't currently support distributed transactions. So, all the UID retrieval and assignment is handled by one server (instanceIdx=0).
 
-GraphQL had to be slightly modified to support mutations. Their current specification system ties into the functions of Javascript (or other execution systems); it does not completely specify the edges that need to be added or modified etc. So, we *extended* their mutation system to use RDF NQuad format of specifying data. Currently, only `set` instruction is supported. Multiple NQuads can be batched together in one mutation. And a query can be sent along with a mutation to get the final result, within the same GraphQL query.
+GraphQL had to be slightly modified to support mutations. Their current specification system ties into the functions of Javascript (or other execution systems); it does not completely specify the data (edges) that need to be added or modified etc. So, we *extended* their mutation system to use RDF NQuad format of specifying data. Currently, only `set` instruction is supported. Multiple NQuads can be batched together in one mutation. And a query can be sent along with a mutation to get the final result, within the same GraphQL query.
 
 Mutations are by nature distributed in this version. They'll first retrieve (or assign) UIDs for the entities specified via instance 0. Once done, they'll send the edges to the corresponding servers, waiting for all of them to execute successfully, before running query portion or returning.
 
