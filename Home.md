@@ -6,3 +6,6 @@ Please use https://discuss.dgraph.io/ for questions, design docs, bug reporting 
 - [Releases](https://discuss.dgraph.io/c/releases) -- Release announcements.
 - [FAQs](https://discuss.dgraph.io/c/faqs) -- Frequently Asked Questions.
 - [Reading](https://discuss.dgraph.io/c/reading) -- What DGraph team and users are currently reading.
+
+Some useful links:
+- [List of Test Queries](https://discuss.dgraph.io/t/list-of-test-queries/22)
