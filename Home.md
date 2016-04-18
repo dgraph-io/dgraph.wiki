@@ -1,1 +1,1 @@
-Welcome to the dgraph wiki!
+Please use https://discuss.dgraph.io/ for questions, design docs, bug reporting and general discussions around DGraph.
