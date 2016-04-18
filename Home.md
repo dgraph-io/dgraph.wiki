@@ -1,6 +1,7 @@
 Please use https://discuss.dgraph.io/ for questions, design docs, bug reporting and general discussions around DGraph.
 
 - [User Talks](https://discuss.dgraph.io/c/user) -- Public discussion around DGraph.
+- [Docs](https://discuss.dgraph.io/c/docs) -- Design Docs and such.
 - [Developer Talks](https://discuss.dgraph.io/c/dev) -- Read only for general public.
 - [Releases](https://discuss.dgraph.io/c/releases) -- Release announcements.
 - [FAQs](https://discuss.dgraph.io/c/faqs) -- Frequently Asked Questions.
