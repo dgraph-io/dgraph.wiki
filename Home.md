@@ -9,3 +9,4 @@ Please use https://discuss.dgraph.io/ for questions, design docs, bug reporting 
 
 Some useful links:
 - [List of Test Queries](https://discuss.dgraph.io/t/list-of-test-queries/22)
+- [Contributing to DGraph](https://discuss.dgraph.io/t/contributing-to-dgraph/20)
